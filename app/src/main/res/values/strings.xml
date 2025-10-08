@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">zaman_yonetimi_uygulamasi</string>
+    <string name="kronometre">KRONOMETRE</string>
+    <string name="Istatistic">İSTATİSTİK</string>
+    <string name="yapList">YAPILACAKLAR LİSTESİ</string>
+    <string name="baslik">ZAMAN YÖNETİMİ</string>
+    <string name="hinEkle">Yapılacakları Ekle...</string>
+    <string name="Ekle">Ekle</string>
+    <string name="sil">SİL</string>
+    <string name="soru">Bu Öğeyi Listeden Silmek İstiyor Musunuz?</string>
+</resources>
